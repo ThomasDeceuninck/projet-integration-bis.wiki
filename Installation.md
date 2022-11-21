@@ -22,7 +22,7 @@ npm install --global expo-cli eas-cli
 
 2. Créez vous un compte expo à [cette adresse](https://expo.dev). C'est sur votre compte expo que vous pourrez visualiser votre projet et récupérer l'apk.
 
-3. Connectez vus avec `expo login``et vérifiez que vous êtes connecté avec `expo whoami``.
+3. Connectez vus avec ``expo login``et vérifiez que vous êtes connecté avec ``expo whoami``.
 ```
 expo login
 expo whoami
