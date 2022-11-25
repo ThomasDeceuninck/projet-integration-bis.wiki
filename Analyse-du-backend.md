@@ -15,4 +15,28 @@ Le script de traitement de signal possède plusieurs rôle et se réfèrent prin
 
 ## base de donnée
 ### choix de SQLite
+lors du choix de notre DB, n'ayant pas beaucoup de tables ni le besoin de centraliser nos informations sur un serveur distant, nous nous sommes directement dirigé vers SQLite qui permet l'utilisation de base de donnée sans devoir installer un système de gestion de base de donnée ni requérir à un administrateur de base de donnée. 
+
+Après réflexion il nous a également été proposé de plutôt partir sur du NOSQL tel que MariaDB. Nous avons donc fait des recherches et tirés des conclusions quant à la technologie que nous devrions choisir.
+
+#### avantages NoSQL intéressant dans le cadre de notre projet
+- Capable de gérer un volume important de données structurées, semi-structurées et non structurées.
+- Il offre des performances rapides et une évolutivité horizontale.
+- Les bases de données NoSQL n’ont pas besoin d’un serveur dédié hautes performances.
+- Simple à mettre en œuvre que d’utiliser un SGBDR (base de donnée relationnelle).
+- Offre une conception de schéma flexible qui peut facilement être modifiée sans interruption de service.
+- pour MariaDB, Il fournit un remplacement direct pour SQLite.
+- capacité à gérer des types de données particulières et facilite leurs traitements
+
+#### avantages SQLite intéressant dans le cadre de notre projet
+- SQLite ne nécessite pas de serveur pour fonctionner. Il peut par conséquent se trouver sur la même machine.
+- Fort documenté et simple à mettre en œuvre.
+- Rapidité d'exécution des requêtes dû à la "proximité" avec le code.
+
+#### en conclusion
+Le NoSQL possède plus d'avantage quant à la capacité de gestion de donnée non structurées, son traitement de grands volumes et le fait qu'il ne soit pas relationnel (inutile pour nous). Seulement il demande de développer un serveur distant ors dans notre contexte de groupe et vu le temp qu'il nous reste nous n'avons pas la possibilité de réadapter notre projet pour ca.
+
+NoSQL parait donc être un meilleur choix à therme pour notre projet, mais SQLite possède grâce aux avantages développé ci-dessus tout aussi adapté à notre projet. Sa rapidité d'exécution (besoin de cycler des fonctions toute les secondes), sa forte documentation et la possibilité de se passer de serveur en font un candidat tout à fait cohérent et rentre tout aussi bien dans le cadre de notre projet. Son plus gros défaut réside dans son faible choix de type de donnée qui nous oblige à faire de la "gymnastique" de traduction mais nous y avons déjà résolu ce problème. 
+
+
 ### Les tables et utilité 
