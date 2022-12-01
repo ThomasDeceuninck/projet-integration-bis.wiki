@@ -7,11 +7,11 @@
 Responsable de la prise de notes et du rapport : 
 
 ### Liste des US choisies : 
--[US 4](https://github.com/AlexandreDoneux/projet-integration-bis/issues/5) : En tant qu'utilisateur porteur du bracelet, j'aimerais pouvoir modifier le seuil minimal pour activer la détection des bruits afin d'adapter la détection de bruits à on environnement. (Sébastien Botty)
--TT: Requête bluetooth, télépgone vers bracelet
--TT:Sécurité bluetooth
--Ecrire l'article sur sécu bluetooth
--Etablir les tests unitaire/intégration/End2End sur le script isolé de la reconnaissance de mot
+- [US 4](https://github.com/AlexandreDoneux/projet-integration-bis/issues/5) : En tant qu'utilisateur porteur du bracelet, j'aimerais pouvoir modifier le seuil minimal pour activer la détection des bruits afin d'adapter la détection de bruits à on environnement. (Sébastien Botty)
+- TT: Requête bluetooth, télépgone vers bracelet
+- TT:Sécurité bluetooth
+- Ecrire l'article sur sécu bluetooth
+- Etablir les tests unitaire/intégration/End2End sur le script isolé de la reconnaissance de mot
 
 
 
