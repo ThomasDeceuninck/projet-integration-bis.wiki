@@ -32,4 +32,11 @@ Responsable de la prise de notes et du rapport : Thomas Deceuninck
 
 ## Sprint retrospective
 
-- 
+- AD: ennuyé par la US perso, librairie dite "niche" qui rend l'utilisation difficile.
+- SB: difficulté d'investissement pour cause de problèmes de santé, perte de motivation modérée, solution a réfléchir en rétrospective.
+- TD: content de l'avancement général, mais prise de conscience du mauvais choix des technologies, un article à été rédigé dans le backend à ce sujet.
+
+- petite réunion à 3 plutôt qu'à 2 afin de s'encourager mutuellement pour cette fin de projet. Cela permettrait de lier nos parties de manières plus cohérentes et éviter les conflits de merge.
+- réorganiser les US prioritaires. La deadline approchant il faut réfléchir à ce qu'on désire finir en priorité.
+- mini présentation des parties de code au groupe afin que chaque membre ai une compréhension globale du projet.
+- augmenter le nombre et diminuer la taille des commits afin d'éviter les conflits de codes. Cela aidera également la consultation de code sans devoir mettre en place une réunion.
