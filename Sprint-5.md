@@ -1,7 +1,7 @@
 # Rapport sprint 5
 
-- SCRUM master : 
-- Product owner : 
+- SCRUM master :
+- Product owner : Thomas Deceuninck
 
 ## Sprint planning meeting
 Responsable de la prise de notes et du rapport : 
