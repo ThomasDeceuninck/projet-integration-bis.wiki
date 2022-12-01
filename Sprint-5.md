@@ -7,6 +7,7 @@
 Responsable de la prise de notes et du rapport : 
 
 ### Liste des US choisies : 
+-[US 5](https://github.com/AlexandreDoneux/projet-integration-bis/issues/6) : En tant qu'utilisateur, j'aimerais que mes bracelets détectent des sons particuliers afin de m'en informer.
 
 ### Aspects intéressants du déroulement
 
