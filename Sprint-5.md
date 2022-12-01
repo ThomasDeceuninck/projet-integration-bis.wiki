@@ -1,13 +1,22 @@
 # Rapport sprint 5
 
-- SCRUM master :
+- SCRUM master :Sébastien Botty
 - Product owner : Thomas Deceuninck
 
 ## Sprint planning meeting
 Responsable de la prise de notes et du rapport : 
 
 ### Liste des US choisies : 
--[US 5](https://github.com/AlexandreDoneux/projet-integration-bis/issues/6) : En tant qu'utilisateur, j'aimerais que mes bracelets détectent des sons particuliers afin de m'en informer.
+-[US 4](https://github.com/AlexandreDoneux/projet-integration-bis/issues/5) : En tant qu'utilisateur porteur du bracelet, j'aimerais pouvoir modifier le seuil minimal pour activer la détection des bruits afin d'adapter la détection de bruits à on environnement. (Sébastien Botty)
+-TT: Requête bluetooth, télépgone vers bracelet
+-TT:Sécurité bluetooth
+-Ecrire l'article sur sécu bluetooth
+-Etablir les tests unitaire/intégration/End2End sur le script isolé de la reconnaissance de mot
+
+
+
+
+
 
 ### Aspects intéressants du déroulement
 
