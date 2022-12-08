@@ -85,7 +85,7 @@ npx expo install expo-dev-client
 
 _rem_ : cette commande mets expo-dev-client comme dependency dans ``package.json``. On en a besoin uniquement pour le développement. Il faut tester de le mettre dans la section devDependencies.
 
-On fera ensuite un build EAS comme dans l'explication plus haut (installation de l'application). Mais il faut d'abord le paramétrer. On va ajouter un type de build dans `pas.json``. On ajoutera dans ``build``: 
+On fera ensuite un build EAS comme dans l'explication plus haut (installation de l'application). Mais il faut d'abord le paramétrer. On va ajouter un type de build dans ``eas.json``. On ajoutera dans ``build``: 
 ```
 "development": {
         "developmentClient": true,
@@ -93,7 +93,7 @@ On fera ensuite un build EAS comme dans l'explication plus haut (installation de
       }
 ```
 
-_rem_ : ``"developmentClient": true `` indique que le build sera utilisé pour un client dev Expo. Ces deux paramètres sont les paramètres par défaut de development. Donc tant que vous avez un type de build appelé "development" dans la liste de build de `pas.json`` ça devrais fonctionner. Ce sont aussi les paramètres présent lorsqu'on crée un fichier de base avec la commande ``eas build:configure`` en terminal.
+_rem_ : ``"developmentClient": true `` indique que le build sera utilisé pour un client dev Expo. Ces deux paramètres sont les paramètres par défaut de development. Donc tant que vous avez un type de build appelé "development" dans la liste de build de ``eas.json`` ça devrais fonctionner. Ce sont aussi les paramètres présent lorsqu'on crée un fichier de base avec la commande ``eas build:configure`` en terminal.
 
 ## Build EAS et installation de l'application
 
