@@ -54,7 +54,7 @@ expo whoami
 ```
 eas build --platform android --profile preview
 ```
-Le flag ``--platform`` indique pour quelle plateforme on veut build. Sa valeur peut être android, ios ou all. On se concentre sur Android dans on va mettre la première option. Le flag ``--profile`` indique quel profile de build on veut utiliser du fichier `pas.json``. Ici on utilise le profile preview. 
+Le flag ``--platform`` indique pour quelle plateforme on veut build. Sa valeur peut être android, ios ou all. On se concentre sur Android dans on va mettre la première option. Le flag ``--profile`` indique quel profile de build on veut utiliser du fichier ``eas.json``. Ici on utilise le profile preview. 
 
 Acceptez les différentes propositions données (création d'un projet, création d'une keystore) et attendez. Le build peut prendre quelques minutes.
 
