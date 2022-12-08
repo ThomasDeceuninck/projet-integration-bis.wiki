@@ -33,7 +33,7 @@
 
 * [[Sprint 1 (pré-scission)]]
 * [[Sprint 2 (pré-scission)]]
-* [[Sprint 3]]
+* [[Sprint 3 (scission)]]
 * [[Sprint 4]]
 * [[Sprint 5]]
 # 6. Technologie
