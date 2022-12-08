@@ -4,7 +4,19 @@
 - Product owner : Thomas Deceuninck
 
 ## Sprint planning meeting
-Responsable de la prise de notes et du rapport : 
+Responsable de la prise de notes et du rapport : Thomas Deceuninck
+
+a faire: 
+
+- requete bluetooth retour -> gestion des attentes
+- secu bluetooth
+- testing requete mot
+- function -> class tds
+- dimensionnement echantillon
+- testing
+- rse
+- fichier des taches
+- video perso
 
 ### Liste des US choisies : 
 - [US 4](https://github.com/AlexandreDoneux/projet-integration-bis/issues/5) : Déterminer la range de valeur et la mettre dans la DB puis envoyer vers la puce via bluetooth
