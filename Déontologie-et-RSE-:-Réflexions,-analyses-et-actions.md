@@ -27,7 +27,7 @@ Le but de base de ce projet est d'aider les personnes malentendantes dans la vie
 
 ### Consommation et production durable
 
-Cet aspect est plutôt lié à l'utilisation et la production des bracelets dans notre projet. Cet aspect sera développé plus bas dans les sections ["Économie circulaire"]() et ["Green IT"]() mais l'idée principale est de limiter les déchets dans la vie des bracelets. On voudrions faire en sorte que les bracelets soient vendus en tant que service plutôt que bien. Cela permettrait à quelqu'un d'autre des les utiliser lorsqu'un utilisateur n'en a plus besoin. Nous voudrions également faire en sorte que un problème matériel sur un bracelet soit facilement repérable et réparable.
+Cet aspect est plutôt lié à l'utilisation et la production des bracelets dans notre projet. Cet aspect sera développé plus bas dans les sections ["Économie circulaire"](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Déontologie-et-RSE-:-Réflexions,-analyses-et-actions#économie-circulaire) et ["Green IT"](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Déontologie-et-RSE-:-Réflexions,-analyses-et-actions#green-it) mais l'idée principale est de limiter les déchets dans la vie des bracelets. On voudrions faire en sorte que les bracelets soient vendus en tant que service plutôt que bien. Cela permettrait à quelqu'un d'autre des les utiliser lorsqu'un utilisateur n'en a plus besoin. Nous voudrions également faire en sorte que un problème matériel sur un bracelet soit facilement repérable et réparable.
 
  
 ![arton5677](https://user-images.githubusercontent.com/94830560/206867814-78e30573-3ec7-43cc-afec-4ed7de786d77.jpg)
