@@ -74,7 +74,7 @@
 * [[Réflexions et mesures mises en place]]
 
 # 13. RSE
-* [[Réflexions, analyses et actions]]
+* [[Déontologie et RSE : Réflexions, analyses et actions]]
 
 # 14. A mettre en avant
 * [[Aspects]]
