@@ -11,7 +11,7 @@
 
 - ### [US 10](/AlexandreDoneux/projet-integration-bis/issues/7) : En tant qu'utilisateur, j'aimerais avoir une page d'accueil pour utiliser l'application. 
 
-- ### [US 11](/AlexandreDoneux/projet-integration-bis/issues/8) : En tant qu'utilisateur, j'aimerais avoir accès à une page option pour configurer certains éléments de l'application/bracelet.(Arnaud Waetermans)
+- ### [US 11](/AlexandreDoneux/projet-integration-bis/issues/8) : En tant qu'utilisateur, j'aimerais avoir accès à une page option pour configurer certains éléments de l'application/bracelet.
 - ### [US 13](/AlexandreDoneux/projet-integration-bis/issues/9) : En tant qu'utilisateur, j'aimerais avoir un bouton d'accueil pour retourner sur la page d'accueil.
 - ### [US 14](/AlexandreDoneux/projet-integration-bis/issues/10) : En tant qu'utilisateur, j'aimerais télécharger l'application pour pouvoir l'utiliser. 
 - ### US 20 : En tant qu'utilisateur, j'aimerais sélectionner et désélectionner des sons pour ne pas qu'ils soient détectés à certains moments.
