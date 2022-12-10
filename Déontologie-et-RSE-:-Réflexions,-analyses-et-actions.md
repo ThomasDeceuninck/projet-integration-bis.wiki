@@ -45,15 +45,27 @@ Nous avons déjà pensé à deux possible manières de détecter un problème ha
 - Mécanisme hardware 
 - Conception permettant une vérification plus aisée de la détection des problèmes
 
-Ajouter des mécanismes de vérification en utilisant du hardware supplémentaire entrainera obligatoirement plus de déchets. Modifier la conception changera peut être également la quantité de matériel nécessaire mais moins selon nos estimations
+Ajouter des mécanismes de vérification en utilisant du hardware supplémentaire entrainera obligatoirement plus de déchets. Modifier la conception changera peut être également la quantité de matériel nécessaire mais moins selon nos estimations. Ce sont des données à calculer dans le futur. 
+
+Pouvoir déterminer où se trouve le composant défectueux d'un matériel ne sert à rien si on ne rend pas ce matériel réparable. C'est pour cela que nous souhaitons également faire en sorte que que les bracelets soient facilement réparable. Nous pouvons faire en sorte qu'un maximum de composants sont indépendants les uns des autres au niveau de la construction. et donc, que si on doit remplacer un composant on ne doive pas en remplacer d'autres dû au fait qu'ils sont trop soudés ensemble.
+
+Pouvoir détecter le matériel hardware défectueux et améliorer la réparabilité sert aussi un autre objectif : réutiliser.
 
 ### Réutiliser
 
+Au lieu de vendre les bracelets comme un produit on peut les vendre comme un service. Cela permettrait de donner une vie plus longue aux bracelets qui ne serviraient plus à quelqu'un. (Nous pouvons penser aux personnes qui n'auront pas besoin des bracelets éternellement.)
+
 ## Démarche RSE (niveau conception et/ou fonctionnalité)
+
+XXXXXX
 
 ## Green-IT
 
-- redite économie circulaire
-- réduire au max la dépense d'énergie (ex: transmission d'info par Bluetooth BLE)
+En plus de limiter les déchets en encourageant la réutilisabilité et la réparabilité (voir [Économie circulaire](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Déontologie-et-RSE-%3A-Réflexions%2C-analyses-et-actions#economie-circulaire)), on aimerait dans le futur améliorer notre projet pour limiter ses dépenses énergétiques. Cela peut passer par : 
+1. L'optimisation du traitement des données et des calculs au niveau du téléphone mobile. Diminuer la charge de travail permets de dépenser moins d'énergie et peut même être bénéfique aux capacités de notre produit.
+2. La modification de la communication entre le téléphone et les bracelets. Nous envoyons pour le moment de manière continue des données enregistrées par les bracelets vers le téléphone. Cette communication peut être gourmande et il est possible de modifier des choses pour diminuer cette consommation (modification de la vitesse et fréquence de transfert, utilisation de BLE au lieu de Bluetooth classique, etc.)
+
+Bien évidemment des études sont nécessaires pour estimer si ces solutions sont faisables.
 
 ## Accessibilité numérique
+
