@@ -69,3 +69,13 @@ Bien évidemment des études sont nécessaires pour estimer si ces solutions son
 
 ## Accessibilité numérique
 
+### Malvoyance
+
+Nous aimerions dans le futur ajoutera une fonctionnalité permettant de modifier la taille de caractère utilisé dans notre application. Pour éviter de devoir passer par une page de paramètres nous aimerions mettre en place cette modifications via les boutons de volume de l'appareil. Vu que ce sont des boutons physiques on peut y accéder directement et ça ne posera pas de problème point de vue son car nous n'en utiliseront pas. Cette fonctionnalité est possible et déjà utilisée sur de nombreux appareils mobiles pour permettre aux utilisateurs de modifier la taille de caractère dans leur messagerie par exemple.
+
+Nous ne pouvons malheureusement pas vraiment mettre en place des solutions pour les personnes atteintes de cécité sévère voir complète. En général on communique avec ces utilisateurs soit via une surface générant du morse, ce qui est très peu pratique sur une application mobile, soit via le son. Sauf qu'ici la cible est spécifiquement les personnes souffrantes de problèmes auditifs. Cette deuxième solution n'est donc pas possible.
+
+### Autres (Daltonisme, trouble de l'attention, ...)
+
+Nous visons à garder une UI simple et facile à utiliser en évitant des animations et structures pouvant perturber certaines personnes. Notre UI étant simple et relativement limité, on aura d'office un environnement ne posant aucun problème aux utilisateurs atteint de daltonisme.
+
