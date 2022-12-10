@@ -17,7 +17,7 @@ XXXX
 ## ODD
 
 Notre projet peut répondre à trois Objectifs de développement durable : 
-- 3 : Bine santé et bien être
+- 3 : Bonne santé et bien être
 - 10 : Inégalités réduites
 - 12 : Consommation et production durable
 
@@ -35,8 +35,25 @@ Cet aspect est plutôt lié à l'utilisation et la production des bracelets dans
 
 ## Économie circulaire
 
+Notre projet peut correspondre à deux boucles de l'économie circulaire : **réparer** et **réutiliser**.
+
+### Réparer
+
+Comme énoncé précédemment, nous aimerions mettre en pouvoir détecter un problème hardware sur les bracelets et faire en sorte qu'ils soient le plus possible réparable. 
+
+Nous avons déjà pensé à deux possible manières de détecter un problème hardware : 
+- Mécanisme hardware 
+- Conception permettant une vérification du fonctionnement et la détection des problèmes XXXXXX
+
+Nous pensions partir sur une réflection de conceptions facilitant la détection de problèmes vu qu'ajouter des mécanismes hardware ajouterai de la consommation de matières premières XXXXX
+
+### Réutiliser
+
 ## Démarche RSE (niveau conception et/ou fonctionnalité)
 
 ## Green-IT
+
+- redite économie circulaire
+- réduire au max la dépense d'énergie (ex: transmission d'info par Bluetooth BLE)
 
 ## Accessibilité numérique
