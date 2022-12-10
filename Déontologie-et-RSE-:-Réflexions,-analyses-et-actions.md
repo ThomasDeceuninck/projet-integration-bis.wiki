@@ -18,7 +18,7 @@ XXXX
 
 Notre projet peut répondre à trois Objectifs de développement durable : 
 - 3 : Bonne santé et bien être
-- 10 : Inégalités réduites
+- (10 : Inégalités réduites)
 - 12 : Consommation et production durable
 
 ### Bonne santé et bien être / Inégalités réduites
@@ -43,9 +43,9 @@ Comme énoncé précédemment, nous aimerions mettre en pouvoir détecter un pro
 
 Nous avons déjà pensé à deux possible manières de détecter un problème hardware : 
 - Mécanisme hardware 
-- Conception permettant une vérification du fonctionnement et la détection des problèmes XXXXXX
+- Conception permettant une vérification plus aisée de la détection des problèmes
 
-Nous pensions partir sur une réflection de conceptions facilitant la détection de problèmes vu qu'ajouter des mécanismes hardware ajouterai de la consommation de matières premières XXXXX
+Ajouter des mécanismes de vérification en utilisant du hardware supplémentaire entrainera obligatoirement plus de déchets. Modifier la conception changera peut être également la quantité de matériel nécessaire mais moins selon nos estimations
 
 ### Réutiliser
 
