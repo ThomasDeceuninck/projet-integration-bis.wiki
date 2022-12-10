@@ -1,11 +1,37 @@
 # La cible et ses besoins
 
+## Description des cibles, ses besoins, motivations et freins
 
+Nos utilisateurs cibles ont déjà été définis de manière complète dans la partie ["Description des utilisateurs cibles"](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Description-des-utilisateurs-cibles) du wiki.
 
+Pour résumer, notre projet cible les personnes en situation de déficience auditive, qu'elle soit de transmission ou de perception. Notre projet sera surtout utile aux malentendants sévère pour les prévenir d'un danger qui les entoure où les prévenir de l'occurrence d'un certain son, d'un certain mot prononcé autour d'eux.
+
+Il est donc évident que notre projet doit prendre en compte, d'un point de vue accessibilité, les difficultés des malentendants. 
+
+## Préoccupation environnementale ou sociétale des cibles
+
+XXXX
 
 # Démarche RSE 
 
 ## ODD
+
+Notre projet peut répondre à trois Objectifs de développement durable : 
+- 3 : Bine santé et bien être
+- 10 : Inégalités réduites
+- 12 : Consommation et production durable
+
+### Bonne santé et bien être / Inégalités réduites
+
+Le but de base de ce projet est d'aider les personnes malentendantes dans la vie de tous les jours. Ce projet permettrai de faciliter leur vie et les protéger de dangers potentiels.
+
+### Consommation et production durable
+
+Cet aspect est plutôt lié à l'utilisation et la production des bracelets dans notre projet. Cet aspect sera développé plus bas dans les sections ["Économie circulaire"]() et ["Green IT"]() mais l'idée principale est de limiter les déchets dans la vie des bracelets. On voudrions faire en sorte que les bracelets soient vendus en tant que service plutôt que bien. Cela permettrait à quelqu'un d'autre des les utiliser lorsqu'un utilisateur n'en a plus besoin. Nous voudrions également faire en sorte que un problème matériel sur un bracelet soit facilement repérable et réparable.
+
+ 
+![arton5677](https://user-images.githubusercontent.com/94830560/206867814-78e30573-3ec7-43cc-afec-4ed7de786d77.jpg)
+
 
 ## Économie circulaire
 
