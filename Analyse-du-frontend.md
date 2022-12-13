@@ -1,4 +1,4 @@
-### Choix des technologie
+## Choix des technologie
 
 Pour notre projet nous avons décidé de nous tourner vers du React native pour plusieurs raisons.
 
@@ -11,21 +11,21 @@ Pour notre projet nous avons décidé de nous tourner vers du React native pour 
 
 
 
-### Fonctionnalités
+## Fonctionnalités
 
 
 Notre application est coupé en 3 écrans principaux et un de détails. 
 
 
-## Ecran de connexion
+### Ecran de connexion
 
 
 
-## Ecran de paramètres
+### Ecran de paramètres
 
 Cet écran permet de paramétrer la sensibilité du bracelet. L'utilisateur choisit à partir de quelle intensité du son il veut que le braceles le notifie du bruit autour de lui. La valeur choisie est envoyée en DB et est ensuite gérée par le backend
 
-## Ecran de sons + détails
+### Ecran de sons + détails
 
 L'écran de sons liste les différents sons enregistrés par l'utilisateur.
 Lors de la première utilisation de l'application, seul un bouton "Ajouter" se trouve sur cette page. Il permet d'aller vers la fenêtre de détails de sons afin de créer le son souhaité.
