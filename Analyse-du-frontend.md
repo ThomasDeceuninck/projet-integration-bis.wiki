@@ -1,31 +1,45 @@
-## Choix des technologie
+# Choix des technologie
 
-Pour notre projet nous avons décidé de nous tourner vers du React native pour plusieurs raisons.
+## Choix final
+
+Pour notre projet nous avons décidé de nous tourner vers du **React native** pour plusieurs raisons.
 
 
- - Nous avions comme but de développer notre application sur android ainsi qu'iOS. React Native nous permettait donc d'avoir un seul code qui fonctionnait sur les deux OS, nous évitant donc d'avoir deux équipes devant chacune rédiger un code adapté à une plateforme. Grace à cela, nous pouvons passer plus de temps sur les fonctionnalités de notre application.
+ - React Native permets d'avoir un même code qui peut être utilisé par Android et IOS. On limite le code spécifique aux systèmes d'exploitation. On s'est cependant, pour ce projet, focalisé sur l'implémentation de la solution sur Android. On voit à l'avenir la possibilité de créer une application mobile hybride.
 
  - React Native a une communauté très active qui développe énormément de modules différents permettant de répondre à un peu près tous les besoins qu'un développeur pourrait avoir grâce aux fréquents ajouts et mis à jours disponibles.
 
-- Plusieurs membres de notre groupe étaient déja familier à React Native et nous ont vendu sa facilité à prendre en main. Ce qui une fois de plus, nous permettrait de gagner du temps. De plus, le côté "composant" du framework nous a fortement plu.
+- Plusieurs membres de notre groupe étaient déja familier à React JS et nous ont vendu sa facilité à prendre en main. Ce qui une fois de plus, nous permettrait de gagner du temps. De plus, le côté "composant" du framework nous a fortement plu. React Native est une couche supérieure à React JS pour pouvoir l'utiliser dans le développement mobile.
+
+## Autres possibilités
+
+- Java
+- Kotlin
+
+## Outils supplémentaires
+
+Tester notre code en créant un fichier .apk à installer à chaque fois est clairement impossible. Il faut d'abord build le fichier, le télécharger et ensuite installer l'application. La manipulation peut facilement prendre un quart d'heure ce qui est très contraignant.
+
+Nous voulions donc dans un premier temps utiliser l'outil expo qui permets de faire tourner l'application sur notre ordinateur et d'y accéder sur un réseau local depuis l'application "Expo Go". L'utilisation est très simple et nous permets d'éviter le build du fichier apk. Un gros problème cependant est le fait qu'on ne peut pas utiliser n'importe quelle librairie. Seulement une certaine quantité déjà prévues par Expo Go. Nous ne pouvions par exemple pas utiliser la communication Bluetooth de notre téléphone, qui est la base de notre projet.
+
+Nous avons contourné ce problème en créant un client de développement expo. L'idée est de recréer une application Expo Go personnalisée avec les librairies qu'on veut. Nous abordons les étapes à suivre dans le point (manuel d'installation)[https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Installation#Installation-de-l'application-de-développement] du wiki.
 
 
-
-## Fonctionnalités
+# Fonctionnalités
 
 
 Notre application est coupé en 3 écrans principaux et un de détails. 
 
 
-### Ecran de connexion
+## Ecran de connexion
 
+ l'écran qui va permettre à l'utilisateur de se connecter à ces bracelets. On fera une écoute des appareils compatibles aux alentours et l'utilisateur devra sélectionner les bracelets qu'il compte utiliser.
 
-
-### Ecran de paramètres
+## Ecran de paramètres
 
 Cet écran permet de paramétrer la sensibilité du bracelet. L'utilisateur choisit à partir de quelle intensité du son il veut que le braceles le notifie du bruit autour de lui. La valeur choisie est envoyée en DB et est ensuite gérée par le backend
 
-### Ecran de sons + détails
+## Ecran de sons + détails
 
 L'écran de sons liste les différents sons enregistrés par l'utilisateur.
 Lors de la première utilisation de l'application, seul un bouton "Ajouter" se trouve sur cette page. Il permet d'aller vers la fenêtre de détails de sons afin de créer le son souhaité.
