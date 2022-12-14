@@ -22,7 +22,7 @@ Tester notre code en créant un fichier .apk à installer à chaque fois est cla
 
 Nous voulions donc dans un premier temps utiliser l'outil expo qui permets de faire tourner l'application sur notre ordinateur et d'y accéder sur un réseau local depuis l'application "Expo Go". L'utilisation est très simple et nous permets d'éviter le build du fichier apk. Un gros problème cependant est le fait qu'on ne peut pas utiliser n'importe quelle librairie. Seulement une certaine quantité déjà prévues par Expo Go. Nous ne pouvions par exemple pas utiliser la communication Bluetooth de notre téléphone, qui est la base de notre projet.
 
-Nous avons contourné ce problème en créant un client de développement expo. L'idée est de recréer une application Expo Go personnalisée avec les librairies qu'on veut. Nous abordons les étapes à suivre dans le point [manuel d'installation](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Installation#Installation-de-l'application-de-développement) du wiki.
+Nous avons contourné ce problème en créant un client de développement expo. L'idée est de recréer une application Expo Go personnalisée avec les librairies qu'on veut. Nous abordons les étapes à suivre dans le point [manuel d'installation](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Installation#installation-de-lapplication-de-développement) du wiki.
 
 
 # Fonctionnalités
