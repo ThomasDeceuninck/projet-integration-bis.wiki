@@ -24,6 +24,9 @@ Nous voulions donc dans un premier temps utiliser l'outil expo qui permets de fa
 
 Nous avons contourné ce problème en créant un client de développement expo. L'idée est de recréer une application Expo Go personnalisée avec les librairies qu'on veut. Nous abordons les étapes à suivre dans le point [manuel d'installation](https://github.com/AlexandreDoneux/projet-integration-bis/wiki/Installation#installation-de-lapplication-de-développement) du wiki.
 
+## Retrospective
+
+En rétrospective notre choix n'était pas le plus adapté dû au coté traitement de signaux de notre projet pour la reconnaissance de mot. Nous devons traiter des informations rapidement et en grand nombre. Dan ce genre de cas l'utilisation du language python aurait plus efficace au vu de sa vitesse de calcul et de traitement de grand nombre de données. Nous ne pouvons dans notre cas pas utiliser de python pour traiter les données. Voilà pourquoi nous aurions du chercher une technologie permettant l'utilisation de python, ou alors, basé sur python.
 
 # Fonctionnalités
 
