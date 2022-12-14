@@ -36,6 +36,7 @@
 * [[Sprint 3 (scission)]]
 * [[Sprint 4]]
 * [[Sprint 5]]
+
 # 6. Technologie
 
 * [[Analyse du frontend]]
@@ -45,6 +46,7 @@
 # 7. Méthodologie
 
 * [[Bonnes pratiques]]
+* [[Communication, outils et méthodes de travail]]
 * [[Organisation du code]]
 * [[Organisation git]]
 
