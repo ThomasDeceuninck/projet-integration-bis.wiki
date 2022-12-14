@@ -11,10 +11,7 @@ Pour notre projet nous avons décidé de nous tourner vers du **React native** p
 
 - Plusieurs membres de notre groupe étaient déja familier à React JS et nous ont vendu sa facilité à prendre en main. Ce qui une fois de plus, nous permettrait de gagner du temps. De plus, le côté "composant" du framework nous a fortement plu. React Native est une couche supérieure à React JS pour pouvoir l'utiliser dans le développement mobile.
 
-## Autres possibilités
 
-- Java
-- Kotlin
 
 ## Outils supplémentaires
 
