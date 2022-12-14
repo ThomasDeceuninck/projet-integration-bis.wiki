@@ -38,7 +38,11 @@ a faire:
 ### Aspects intéressants du déroulement
 
 ## Daily SCRUM meeting
-Responsable de la prise de notes et du rapport : 
+Responsable de la prise de notes et du rapport : 14/12 Thomas Deceuninck
+
+- technologies wiki (a finir but ok)
+- methodo wiki (bonnes pratiques, organisation code)
+- archi wiki (arcitecture, structure db, fonctionement int)
 
 ## Sprint review
 Responsable de la prise de notes et du rapport : 
