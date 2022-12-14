@@ -18,7 +18,7 @@ Vu que nous utilisons React Native un portage vers IOS est faisable en reprenant
 
 ## Arduino UNO
 
-Nous allons utiliser comme base de nos bracelets des cartes Arduino UNO. Nous n'avons pas en notre possession des cartes de la marque Arduino mais elles sont en tout point pareil (capacités et hardware). La tache principale de l'Arduino sera de récolter les informations du micro et de les communiquer au smartphone via une connexion Bluetooth. Il recevra également des instructions venant du smartphone pour activer un module vibreur indiquant une information au porteur du bracelet.
+Nous allons utiliser comme base de nos bracelets des cartes Arduino UNO. Nous n'avons pas en notre possession des cartes de la marque Arduino mais elles sont en tout point pareil (capacités et hardware). La tache principale de l'Arduino sera de récolter les informations du micro et de les communiquer au smartphone via une connexion Bluetooth. Il recevra également des instructions venant du smartphone pour activer un module vibreur indiquant une information au porteur du bracelet. Nous avons ajouté au bracelet une led ayant la même fonctionnalité que le vibreur car la led est plus visible pour observer le fonctionnement. 
 
 ![A000066_01 iso_1000x750](https://user-images.githubusercontent.com/94830560/197626279-3eec9ca1-d345-4a83-b71c-2d1ce46d7878.jpg)
 
@@ -40,7 +40,7 @@ Module utilisé pour la communication Bluetooth. Il utilise du Bluetooth de clas
 
 ![1 Main_1x_HC-05BluetoothModule_800x](https://user-images.githubusercontent.com/94830560/197629000-ca553fa5-409c-4ad7-a588-f27dae449248.jpg)
 
-Pour une amélioration future il serait possible de passer à un module HC-08 permettant l'utilisation de BLE ("Bluetooth Low Energy"). BLE possède une vitesse de transmission similaire au Bluetooth classique mais consomme dix fois moins d'énergie. 
+Nous avons également réfléchi à la possibilité d'utiliser un module HC-08 permettant l'utilisation de BLE ("Bluetooth Low Energy"). BLE possède une vitesse de transmission similaire au Bluetooth classique mais consomme dix fois moins d'énergie. Mais avons discrédité cette solution car le BLE envoie des données plus par rafales et n'est pas le meilleur choix pur une communication continue. Vu que nous envoyons constamment des données du bracelet vers le téléphone nous sommes resté sur l'utilisation du Bluetooth classique.
 
 ## Alimentation
 
