@@ -9,7 +9,10 @@ nous avons défini un ensemble de règles à suivre pour améliorer la qualité 
 - Mettre en place des systèmes de try-catch pour détecter un maximum d'erreur et y répondre le plus efficacement possible.
 - Utiliser des noms de variables, fonctions, etc. de manière adéquate pour que leur but dans le code soit compréhensible.
 - Import des paquets au début des fichiers.
+- Import uniquement de ce dont on a besoin dans une librairie. Pas d'import superflu.
 - Séparation des imports en paragraphes en fonction de leur type (import d'un composant d'un autre fichier, d'une librairie, d'un composant externe, etc.).
+- Bloquer les versions des paquets pour éviter des problèmes de compatibilité.
+- Utiliser des classes pour définir des composant React et non des fonctions.
 
 Nous nous efforçons à respecter ces règles le plus possible pour garder un code de qualité.
 
