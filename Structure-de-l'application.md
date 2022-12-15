@@ -31,8 +31,18 @@ Node.js est un fichier par défaut qui stocke tout les packages utilisés par no
 
 ### tds.js
 
-
+Cette page est relative à l'ensemble des fonctions de traitements de signaux relative aux US1.2 et 5. il y a plusieurs fonctions s'appelant en cascade pour éviter les redondances dont voici la liste:
+- **separateur_de_flux**, cette fonction est celle appelée en App.js pour ordonner le traitement d'un court signal
+- **purificateur_signal** il permet d' appliquer un filtre moyenneur sur le signal par 5, potentiellement obsolète selon le taux d'échantillonnage de notre micro.
+- **amplitude_sup**, cette fonction permet de vérifier et si une valeur dépasse le taux maximal ordonner tiré de la base de donnée.
+- **reconnaissance_de_mot**, cette fonction est centrale quand à la reconnaissance de mot, elle appelle les fonctions nécessaire avec les bons paramètre et renvoie ce qu'il faut selon leurs résultats
+- **transforme_fourier2**, cette fonction permet de retourner la transformée de Fourier d'un signal, peut retourner 2 types de formats selon ce qui est demandé en paramètre.
+-**comparaison_fourier** cette fonction compare une transformée de Fourier prise en paramètre avec toute celle mise en DB et renvoie true si une similitude suffisante est trouvée.
+- **requete_max**, permet de renvoyer une requète au bracelet si appelé mais potentiellement obsolète selon nos choix de programmations.
+- **requete_mot**, idem que la précédente.
 
 ### DBCreation.js
+
+Cette page possède les fonctions qui permettent de créer la base de donnée SQLite et y insérer les valeurs minimum à son bon fonctionnement.
 
 ## Microprocesseur
