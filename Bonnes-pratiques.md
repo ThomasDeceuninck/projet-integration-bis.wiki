@@ -29,9 +29,7 @@ Des complications au sein du groupe nous ont fortement freiné sur le projet. Il
 
 - Utilisation de [**Typescript**](https://www.typescriptlang.org) : c'est un language de programmation basé sur Javascript qui permets de typer les variables qu'on utilise. Cela ajoute une sécurité en plus des notre code car une variable ne peut pas changer de type. On doit le prendre en compte mais cela permets de repérer les erreurs et bugs plus facilement.
 - Utilisation d'un **Lint** (ex : [ESlint](https://eslint.org) ) : Un Lint est un outil permettant la vérification automatique d'un code en fonction des règles de codage qu'on lui définit. On peut indiquer au Lint l'ensemble des règles que nous avons décidé de mettre en place et celui-ci nous préviendra dans le cas où elle ne sont as respectées.
-- Utilisation de Babel
-
-## Utilisation de [**Babel**](https://babeljs.io) : c'est un transpilateur qui transforme du Javascript moderne en Javascript supporte par les systèmes plus anciens. Pour certains anciens systèmes et browser certaines fonctionnalités ne vont pas correctement fonctionner. Elle va transformer les fonctionnalités au de ES6 ou plus en code Javascript ES5 équivalent. Par exemple les fonctions fléchées et les classes les ont pas forcément supportés par tous les systèmes. Babel transpilera le code pour qu'il soit compréhensible par ceux-ci.
+- Utilisation de [**Babel**](https://babeljs.io) : c'est un transpilateur qui transforme du Javascript moderne en Javascript supporte par les systèmes plus anciens. Pour certains anciens systèmes et browser certaines fonctionnalités ne vont pas correctement fonctionner. Elle va transformer les fonctionnalités au de ES6 ou plus en code Javascript ES5 équivalent. Par exemple les fonctions fléchées et les classes les ont pas forcément supportés par tous les systèmes. Babel transpilera le code pour qu'il soit compréhensible par ceux-ci.
 
 
 
