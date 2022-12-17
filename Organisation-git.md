@@ -19,9 +19,9 @@ On créera une branche par feature définie par une US. Dès qu'une feature est 
 
 Chaque commit doit avoir la même forme : 
 
-1. premier paragraphe : comporte le type de commit (voir plus bas) et décrit brièvement le changement.
-2. deuxième paragraphe : indique pourquoi le changement a été fait et décrit plus précisément le changement.
-3. troisième paragraphe : indique à quel issue le commit fait référence. Si il ferme l'issue on le note aussi.
+1. premier paragraphe (titre) : comporte le type de commit (voir plus bas) et décrit brièvement le changement.
+2. deuxième paragraphe : indique pourquoi le changement a été fait (bug, amélioration, etc.) et décrit plus précisément le changement.
+3. troisième paragraphe : indique à quelle US et quelle issue le commit fait référence. Si il ferme l'issue on le note aussi.
 
 ## Types de commits 
 
