@@ -8,9 +8,9 @@ Pour résumer, notre projet cible les personnes en situation de déficience audi
 
 Il est donc évident que notre projet doit prendre en compte, d'un point de vue accessibilité, les difficultés des malentendants. 
 
-## Préoccupation environnementale ou sociétale des cibles
+## Préoccupations environnementale ou sociétale des cibles
 
-XXXX
+Nos cibles n'ont pas vraiment de préoccupations propres. Elles peuvent en avoir mais ce n'est pas forcément quelque chose qui leur est propre.
 
 # Démarche RSE 
 
@@ -18,7 +18,7 @@ XXXX
 
 Notre projet peut répondre à trois Objectifs de développement durable : 
 - 3 : Bonne santé et bien être
-- (10 : Inégalités réduites)
+- 10 : Inégalités réduites
 - 12 : Consommation et production durable
 
 ### Bonne santé et bien être / Inégalités réduites
@@ -55,9 +55,6 @@ Pouvoir détecter le matériel hardware défectueux et améliorer la réparabili
 
 Au lieu de vendre les bracelets comme un produit on peut les vendre comme un service. Cela permettrait de donner une vie plus longue aux bracelets qui ne serviraient plus à quelqu'un. (Nous pouvons penser aux personnes qui n'auront pas besoin des bracelets éternellement.)
 
-## Démarche RSE (niveau conception et/ou fonctionnalité)
-
-XXXXXX
 
 ## Green-IT
 
@@ -78,4 +75,20 @@ Nous ne pouvons malheureusement pas vraiment mettre en place des solutions pour 
 ### Autres (Daltonisme, trouble de l'attention, ...)
 
 Nous visons à garder une UI simple et facile à utiliser en évitant des animations et structures pouvant perturber certaines personnes. Notre UI étant simple et relativement limité, on aura d'office un environnement ne posant aucun problème aux utilisateurs atteint de daltonisme.
+
+## Accessibilité du site web
+
+En dehors de notre projet à proprement parler nous aurons dans le futur un site présentant notre produit et permettant d'acquérir notre service. Il faut pour ce site aussi respecter des règles d'accessibilité. Nous voulions respecter les éléments suivants : 
+
+- **Limiter la complexité du site** : Au plus le site est simple, au mieux l'expérience utilisateur sera et au plus facile l'utilisateur aura pour utiliser notre site. 
+
+- **Eviter des animations et designs distrayants** : Un design distrayant, voir des animations peuvent être très embêtants pour certaines personnes. Notamment les personnes atteintes de troubles de l'attention. Limiter ces éléments améliorera grandement leur expérience utilisateur.
+
+- **Sous-titrage en plusieurs langues de potentiels vidéo informatives** : Cette élément peut être bénéfique au personnes malentendantes (la cible de notre projet), ainsi qu'aux personnes n'étant pas familier avec la langue des vidéos utilisées.
+
+- **Bien structurer la page web en utilisant des balises et notations adaptées** : HTML possède de nombreuses balises et outils à ajouter dans la structure du site web. Leur présence peut faciliter leur utilisation avec des outils d'accessibilité pour personnes malvoyantes comme par exemple ses outils lisant la structure d'une page web, ainsi que l'accès aux éléments d'une page web à l'aide de la touche ``Tab``.
+
+- **Choix des couleurs/représentations en prenant en compte les problèmes de daltonisme** : Une personne souffrant de Daltonisme peut avoir des problèmes pour distinguer différentes couleurs. Nous voulons donc faire attention lors de l'utilisation des couleurs ou du type de représentations utilisées dans notre site. Le cas connu est celui des graphiques où les différentes couleurs ne sont pas distinguables pour une personne Daltonienne.
+
+
 
