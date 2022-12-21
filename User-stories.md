@@ -16,7 +16,7 @@
 - ### [US 14](/AlexandreDoneux/projet-integration-bis/issues/10) : En tant qu'utilisateur, j'aimerais télécharger l'application pour pouvoir l'utiliser. 
 - ### US 20 : En tant qu'utilisateur, j'aimerais sélectionner et désélectionner des sons pour ne pas qu'ils soient détectés à certains moments.
 
-- ### US 21.1(/AlexandreDoneux/projet-integration-bis/issues/18) : En tant qu'utilisateur, j'aimerais avoir une page de détails pour chaque mot enregistré pour pouvoir le modifier (description du mot, enregistrement, choix vibration, écoute du mot)
+- ### [US 21.1](/AlexandreDoneux/projet-integration-bis/issues/18) : En tant qu'utilisateur, j'aimerais avoir une page de détails pour chaque mot enregistré pour pouvoir le modifier (description du mot, enregistrement, choix vibration, écoute du mot)
 
 - ### US 22 : En tant qu'utilisateur, j'aimerais pouvoir avoir une liste des appareils bluetooth à proximité afin de pouvoir détecter mon bracelet.
 - ### US 23 : En tant qu'utilisateur, j'aimerais pouvoir sélectionner le bracelet de mon choix dans la liste des appareils bluetooth à proximité pour pouvoir connecter mon bracelet.
