@@ -10,15 +10,13 @@
 
 * [[Objectif du projet]]
 * [[Maquettes et schémas]]
-* [[Contraintes techniques]]
-* [[Demandes fonctionnelles]]
+
 
 # 2. Client
 
 * [[Description du client]]
 * [[Description des utilisateurs cibles]]
 * [[Réunions avec le client]]
-* [[Notes des réunions]]
 
 # 3. Backlog
 
@@ -54,9 +52,7 @@
 # 8. Architecture / Schémas
 
 * [[Structure de l'application]]
-* [[Structure DB]]
 * [[Fonctionnements intéressants du projet]]
-* [[Configurations]]
 * [[Déploiement]]
 * [[Schémas(DB, UML, électronique, réseau, ...)]]
 
@@ -68,8 +64,6 @@
 # 10. Sécurité
 * [[Sécurité]]
 
-# 11. Devops
-* [[Réalisations]]
 
 # 12. GDPR
 * [[Réflexions et mesures mises en place]]
@@ -77,8 +71,6 @@
 # 13. RSE
 * [[Déontologie et RSE : Réflexions, analyses et actions]]
 
-# 14. A mettre en avant
-* [[Aspects]]
 
 # 15. Manuel d'installation
 * [[Installation]]
