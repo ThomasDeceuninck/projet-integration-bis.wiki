@@ -6,7 +6,7 @@
 - ### [US 3.2](/AlexandreDoneux/projet-integration-bis/issues/4) : En tant qu'utilisateur j'aimerais pouvoir appareiller mes bracelets à mon téléphone afin de permettre une communication entre eux. (Alexandre Doneux)
 - ### US 3.3 : En tant qu'utilisateur j'aimerais pouvoir appareiller mes bracelets depuis l'application afin d'avoir une utilisation du produit plus facile.
 - ### US 3.4 : En tant qu'utilisateur j'aimerais pouvoir appareiller mes bracelets à mon téléphone de manière sécurisée afin d'avoir une communication sécurisée et discrète au sein de mon produit.
-- ### [US 4](/AlexandreDoneux/projet-integration-bis/issues/5) : En tant qu'utilisateur porteur du bracelet, j'aimerais pouvoir modifier le seuil minimal pour activer la détection des bruits afin d'adapter la détection de bruits à on environnement. (Sébastien Botty)
+- ### [US 4](/AlexandreDoneux/projet-integration-bis/issues/5) : En tant qu'utilisateur porteur du bracelet, j'aimerais pouvoir modifier le seuil minimal pour activer la détection des bruits afin d'adapter la détection de bruits à mon environnement.
 - ### [US 5](/AlexandreDoneux/projet-integration-bis/issues/6) : En tant qu'utilisateur, j'aimerais que mes bracelets détectent des sons particuliers afin de m'en informer. 
 
 - ### [US 10](/AlexandreDoneux/projet-integration-bis/issues/7) : En tant qu'utilisateur, j'aimerais avoir une page d'accueil pour utiliser l'application. 
@@ -16,7 +16,7 @@
 - ### [US 14](/AlexandreDoneux/projet-integration-bis/issues/10) : En tant qu'utilisateur, j'aimerais télécharger l'application pour pouvoir l'utiliser. 
 - ### US 20 : En tant qu'utilisateur, j'aimerais sélectionner et désélectionner des sons pour ne pas qu'ils soient détectés à certains moments.
 
-- ### [US 21.1](/AlexandreDoneux/projet-integration-bis/issues/18) : En tant qu'utilisateur, j'aimerais avoir une page de détails pour chaque mot enregistré pour pouvoir le modifier (description du mot, enregistrement, choix vibration, écoute du mot)
+- ### [US 21.1](/AlexandreDoneux/projet-integration-bis/issues/18) : En tant qu'utilisateur, j'aimerais avoir une page de détails pour chaque mot enregistré pour pouvoir le modifier (description du mot, enregistrement, choix vibration, écoute du mot) (Sébastien Botty)
 
 - ### US 22 : En tant qu'utilisateur, j'aimerais pouvoir avoir une liste des appareils bluetooth à proximité afin de pouvoir détecter mon bracelet.
 - ### US 23 : En tant qu'utilisateur, j'aimerais pouvoir sélectionner le bracelet de mon choix dans la liste des appareils bluetooth à proximité pour pouvoir connecter mon bracelet.
