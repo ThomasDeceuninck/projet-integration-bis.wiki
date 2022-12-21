@@ -1,0 +1,3 @@
+Vu la nature de notre projet nous n'avons pas besoin de déployer une base de donnée ou un backend sur un serveur distant. Tout se fera en local sur le téléphone mobile de l'utilisateur.
+
+Dans l'idéal il faudrait rendre l'application mobile accessible depuis un store d'application. Cela permettrai un accès plus aisé. Mais vu que notre projet n'est pas dans sa version finale nous préférons donner accès au fichier .pka de l'application par un simple lien.
