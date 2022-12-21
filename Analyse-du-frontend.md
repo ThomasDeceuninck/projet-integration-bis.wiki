@@ -33,7 +33,11 @@ Notre application est coupé en 3 écrans principaux et un de détails.
 
 ## Ecran de connexion
 
- l'écran qui va permettre à l'utilisateur de se connecter à ces bracelets. On fera une écoute des appareils compatibles aux alentours et l'utilisateur devra sélectionner les bracelets qu'il compte utiliser.
+ l'écran qui va permettre à l'utilisateur de se connecter à ces bracelets. L'idée de base est de faire un Scan Bluetooth et d'afficher une liste des appareils disponibles à proximité et qui pourraient être un bracelet. Nous avons pour le moment hardcodé un nom de module Bluetooth à pré-sélectionner.
+
+Nous avons donc deux boutons : 
+- Un bouton effectuant un Scan des appareils Bluetooth disponible aux alentours.
+- Un bouton permettant de se connecter à l'appareil Bluetooth qu'on a pré-sélectionné, le bracelet Bluetooth.
 
 ## Ecran de paramètres
 
