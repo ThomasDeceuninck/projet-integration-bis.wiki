@@ -39,3 +39,18 @@ NoSQL parait donc être un meilleur choix à therme pour notre projet, mais SQLi
 
 
 ### Les tables et utilité 
+
+Nous avons deux tables  différentes.
+
+La première, "settings" contient deux colonnes: "name" et "valeur". Cette table contient simplement la valeur du seuil minimum de notification de bruit par les micros. Cette valeur est modifiée via le slider sur la page settings. Elle sert à ce que les bracelets ne réagissent pas au bruit tant que celui-ci n'est pas supérieur au seuil choisi par l'utilisateur.
+
+
+La deuxième, "specialwords". Celle-ci comporte les champs "Id", description, isChecked, audio, vibration
+
+- id(primary key autoincrémenté): permet de distinguer chacun des mots
+- description(text): Une description du mot/bruit enregistré
+- isChecked(boolean): Indique si le mot doit être reconnu par les bracelets ou pas -> Possibilité de désactiver la reconnaissance de certains mots enregistrés
+- audio(blob): fichier audio enregistré
+- vibration(int): Numéro de la séquence de vibration qui est reliée au mot ( pas implémenté)
+
+Toutes ces données sont modifiées via la page de détails de mots
