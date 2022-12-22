@@ -53,4 +53,4 @@ La deuxième, "specialwords". Celle-ci comporte les champs "Id", description, is
 - audio(blob): fichier audio enregistré
 - vibration(int): Numéro de la séquence de vibration qui est reliée au mot ( pas implémenté)
 
-Toutes ces données sont modifiées via la page de détails de mots
+Cette table sert donc à stocker les mots spécifiques que les bracelets doivent reconnaitre ainsi que ses "paramètres"
